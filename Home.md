@@ -11,50 +11,37 @@ Android Studio (for emulator testing)
 Supabase account (free)
 
 1. Clone the Repo
-bash
-Copy
-Edit
+
 git clone https://github.com/your-username/return-pocket.git
 cd return-pocket
 npm install
+
 🔐 2. Set Up Supabase
 
 📁 3. Environment Config
 In src/environments/environment.ts, paste your keys:
 
-ts
-Copy
-Edit
 export const environment = {
   production: false,
   supabaseUrl: 'https://your-project.supabase.co',
   supabaseKey: 'your-anon-key'
 };
+
 Do the same in environment.prod.ts if building for production.
 
 4. Capacitor Setup (for native features)
-bash
-Copy
-Edit
 ionic build
 npx cap add android
 npx cap sync
 5. Run the App
 Web (Dev Mode)
-bash
-Copy
-Edit
+
 ionic serve
 Android Emulator
-bash
-Copy
-Edit
+
 npx cap open android
 Then run it via Android Studio or:
 
-bash
-Copy
-Edit
 npx cap run android
 Notes
 Uses SQLite for offline storage.
